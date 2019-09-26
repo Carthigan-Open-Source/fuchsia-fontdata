@@ -1,0 +1,75 @@
+[
+  {
+    "destination": "roboto",
+    "files": [
+      "github.com/google/fonts/apache/roboto/Roboto-BlackItalic.ttf",
+      "github.com/google/fonts/apache/roboto/Roboto-Black.ttf",
+      "github.com/google/fonts/apache/roboto/Roboto-BoldItalic.ttf",
+      "github.com/google/fonts/apache/roboto/Roboto-Bold.ttf",
+      "github.com/google/fonts/apache/roboto/Roboto-Italic.ttf",
+      "github.com/google/fonts/apache/roboto/Roboto-LightItalic.ttf",
+      "github.com/google/fonts/apache/roboto/Roboto-Light.ttf",
+      "github.com/google/fonts/apache/roboto/Roboto-MediumItalic.ttf",
+      "github.com/google/fonts/apache/roboto/Roboto-Medium.ttf",
+      "github.com/google/fonts/apache/roboto/Roboto-Regular.ttf",
+      "github.com/google/fonts/apache/roboto/Roboto-ThinItalic.ttf",
+      "github.com/google/fonts/apache/roboto/Roboto-Thin.ttf",
+      "github.com/google/fonts/apache/roboto/LICENSE.txt"
+    ]
+  },
+  {
+    "destination": "robotocondensed",
+    "files": [
+      "github.com/google/fonts/apache/robotocondensed/RobotoCondensed-BoldItalic.ttf",
+      "github.com/google/fonts/apache/robotocondensed/RobotoCondensed-Bold.ttf",
+      "github.com/google/fonts/apache/robotocondensed/RobotoCondensed-Italic.ttf",
+      "github.com/google/fonts/apache/robotocondensed/RobotoCondensed-LightItalic.ttf",
+      "github.com/google/fonts/apache/robotocondensed/RobotoCondensed-Light.ttf",
+      "github.com/google/fonts/apache/robotocondensed/RobotoCondensed-Regular.ttf",
+      "github.com/google/fonts/apache/robotocondensed/LICENSE.txt"
+    ]
+  },
+  {
+    "destination": "robotomono",
+    "files": [
+      "github.com/google/fonts/apache/robotomono/RobotoMono-BoldItalic.ttf",
+      "github.com/google/fonts/apache/robotomono/RobotoMono-Bold.ttf",
+      "github.com/google/fonts/apache/robotomono/RobotoMono-Italic.ttf",
+      "github.com/google/fonts/apache/robotomono/RobotoMono-LightItalic.ttf",
+      "github.com/google/fonts/apache/robotomono/RobotoMono-Light.ttf",
+      "github.com/google/fonts/apache/robotomono/RobotoMono-MediumItalic.ttf",
+      "github.com/google/fonts/apache/robotomono/RobotoMono-Medium.ttf",
+      "github.com/google/fonts/apache/robotomono/RobotoMono-Regular.ttf",
+      "github.com/google/fonts/apache/robotomono/RobotoMono-ThinItalic.ttf",
+      "github.com/google/fonts/apache/robotomono/RobotoMono-Thin.ttf",
+      "github.com/google/fonts/apache/robotomono/LICENSE.txt"
+    ]
+  },
+  {
+    "destination": "material",
+    "files": [
+      "github.com/google/material-design-icons/iconfont/MaterialIcons-Regular.ttf",
+      "github.com/google/material-design-icons/LICENSE"
+    ]
+  },
+  {
+    "destination": "noto-cjk",
+    "files": [
+      "github.com/googlefonts/noto-cjk/NotoSansCJK-Black.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSansCJK-Bold.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSansCJK-DemiLight.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSansCJK-Light.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSansCJK-Medium.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSansCJK-Regular.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSansCJK-Thin.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSerifCJK-Black.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSerifCJK-Bold.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSerifCJK-ExtraLight.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSerifCJK-Light.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSerifCJK-Medium.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSerifCJK-Regular.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSerifCJK-SemiBold.ttc",
+      "github.com/googlefonts/noto-cjk/LICENSE"
+    ]
+  }
+]
