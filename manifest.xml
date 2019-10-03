@@ -14,9 +14,9 @@
         remote="https://github.googlesource.com/google/material-design-icons"
         revision="224895a86501195e7a7ff3dde18e39f00b8e3d5a"/>
     <project
-        name="github.com/googlei18n/noto-cjk"
-        path="github.com/googlei18n/noto-cjk"
-        remote="https://github.googlesource.com/googlei18n/noto-cjk"
+        name="github.com/googlefonts/noto-cjk"
+        path="github.com/googlefonts/noto-cjk"
+        remote="https://github.googlesource.com/googlefonts/noto-cjk"
         revision="be6c059ac1587e556e2412b27f5155c8eb3ddbe6"/>
   </projects>
 </manifest>
