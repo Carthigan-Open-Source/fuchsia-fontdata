@@ -3,7 +3,7 @@
   <imports>
   </imports>
   <projects>
-    <-- Self-reference; cannot be put in root checkout !-->
+    <!-- Self-reference; cannot be put in root checkout -->
     <project
         name="fontdata"
         path="fontdata"
