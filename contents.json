@@ -1,5 +1,11 @@
 [
   {
+    "destination": "",
+    "files": [
+      "fontdata/fuchsia.font_catalog.json"
+    ]
+  },
+  {
     "destination": "roboto",
     "files": [
       "github.com/google/fonts/apache/roboto/Roboto-BlackItalic.ttf",

@@ -1,0 +1,13 @@
+# IDEs
+.idea/**
+
+# JIRI
+.jiri_root/**
+.jiri_manifest
+
+# JIRI checkouts
+github.com/**
+
+# Testing paths
+staging/**
+output/**
