@@ -3,26 +3,27 @@
   <imports>
   </imports>
   <projects>
+    <-- Self-reference; cannot be put in root checkout !->
     <project
         name="fontdata"
-        path="."
+        path="fontdata"
         remote="https://fuchsia.googlesource.com/fontdata"/>
     <project
         name="github.com/google/fonts"
         path="github.com/google/fonts"
-        remote="https://fuchsia.googlesource.com/third_party/google/fonts"
+        remote="https://fuchsia.googlesource.com/third_party/github.com/google/fonts"
         remotebranch="upstream/master"
         revision="76d80d204e18c793158aaeb80e524197a333a68a"/>
     <project
         name="github.com/google/material-design-icons"
         path="github.com/google/material-design-icons"
-        remote="https://fuchsia.googlesource.com/third_party/google/material-design-icons"
+        remote="https://fuchsia.googlesource.com/third_party/github.com/google/material-design-icons"
         remotebranch="upstream/master"
         revision="224895a86501195e7a7ff3dde18e39f00b8e3d5a"/>
     <project
         name="github.com/googlefonts/noto-cjk"
         path="github.com/googlefonts/noto-cjk"
-        remote="https://fuchsia.googlesource.com/third_party/googlefonts/noto-cjk"
+        remote="https://fuchsia.googlesource.com/third_party/github.com/googlefonts/noto-cjk"
         remotebranch="upstream/master"
         revision="be6c059ac1587e556e2412b27f5155c8eb3ddbe6"/>
   </projects>
