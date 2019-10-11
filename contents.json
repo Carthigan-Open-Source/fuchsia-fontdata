@@ -52,6 +52,16 @@
     ]
   },
   {
+    "destination": "robotoslab",
+    "files": [
+      "github.com/google/fonts/apache/robotoslab/RobotoSlab-Bold.ttf",
+      "github.com/google/fonts/apache/robotoslab/RobotoSlab-Light.ttf",
+      "github.com/google/fonts/apache/robotoslab/RobotoSlab-Regular.ttf",
+      "github.com/google/fonts/apache/robotoslab/RobotoSlab-Thin.ttf",
+      "github.com/google/fonts/apache/robotoslab/LICENSE.txt"
+    ]
+  },
+  {
     "destination": "material",
     "files": [
       "github.com/google/material-design-icons/iconfont/MaterialIcons-Regular.ttf",

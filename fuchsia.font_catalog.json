@@ -263,6 +263,45 @@
       ]
     },
     {
+      "name": "Roboto Slab",
+      "fallback": true,
+      "generic_family": "serif",
+      "assets": [
+        {
+          "file_name": "RobotoSlab-Bold.ttf",
+          "typefaces": [
+            {
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "RobotoSlab-Light.ttf",
+          "typefaces": [
+            {
+              "weight": 300
+            }
+          ]
+        },
+        {
+          "file_name": "RobotoSlab-Regular.ttf",
+          "typefaces": [
+            {
+              "weight": 400
+            }
+          ]
+        },
+        {
+          "file_name": "RobotoSlab-Thin.ttf",
+          "typefaces": [
+            {
+              "weight": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "Material Design Icons",
       "aliases": [
         "Material Icons",
