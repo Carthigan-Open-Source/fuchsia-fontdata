@@ -304,8 +304,12 @@
     {
       "name": "Material Design Icons",
       "aliases": [
-        "Material Icons",
-        "Material Design"
+        {
+          "names": [
+            "Material Icons",
+            "Material Design"
+          ]
+        }
       ],
       "fallback": false,
       "assets": [
