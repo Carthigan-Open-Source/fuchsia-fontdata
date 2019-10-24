@@ -742,13 +742,6 @@
                 "zh-Bopo"
               ],
               "weight": 900
-            },
-            {
-              "index": 4,
-              "languages": [
-                "zh-HK"
-              ],
-              "weight": 900
             }
           ]
         },
@@ -781,13 +774,6 @@
               "languages": [
                 "zh-Hant",
                 "zh-Bopo"
-              ],
-              "weight": 700
-            },
-            {
-              "index": 4,
-              "languages": [
-                "zh-HK"
               ],
               "weight": 700
             }
@@ -824,13 +810,6 @@
                 "zh-Bopo"
               ],
               "weight": 200
-            },
-            {
-              "index": 4,
-              "languages": [
-                "zh-HK"
-              ],
-              "weight": 200
             }
           ]
         },
@@ -863,13 +842,6 @@
               "languages": [
                 "zh-Hant",
                 "zh-Bopo"
-              ],
-              "weight": 300
-            },
-            {
-              "index": 4,
-              "languages": [
-                "zh-HK"
               ],
               "weight": 300
             }
@@ -906,13 +878,6 @@
                 "zh-Bopo"
               ],
               "weight": 500
-            },
-            {
-              "index": 4,
-              "languages": [
-                "zh-HK"
-              ],
-              "weight": 500
             }
           ]
         },
@@ -943,12 +908,40 @@
                 "zh-Hant",
                 "zh-Bopo"
               ]
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-SemiBold.ttc",
+          "typefaces": [
+            {
+              "index": 0,
+              "languages": [
+                "ja"
+              ],
+              "weight": 600
             },
             {
-              "index": 4,
+              "index": 1,
               "languages": [
-                "zh-HK"
-              ]
+                "ko"
+              ],
+              "weight": 600
+            },
+            {
+              "index": 2,
+              "languages": [
+                "zh-Hans"
+              ],
+              "weight": 600
+            },
+            {
+              "index": 3,
+              "languages": [
+                "zh-Hant",
+                "zh-Bopo"
+              ],
+              "weight": 600
             }
           ]
         },
@@ -1002,6 +995,62 @@
           "names": [
             "Noto Mono CJK",
             "Noto CJK Mono"
+          ]
+        },
+        {
+          "names": [
+            "Noto Sans Mono CJK HK",
+            "Noto Sans Mono HK",
+            "Noto Mono CJK HK",
+            "Noto Mono HK"
+          ],
+          "languages": [
+            "zh-HK"
+          ]
+        },
+        {
+          "names": [
+            "Noto Sans Mono CJK JP",
+            "Noto Sans Mono JP",
+            "Noto Mono CJK JP",
+            "Noto Mono JP"
+          ],
+          "languages": [
+            "ja"
+          ]
+        },
+        {
+          "names": [
+            "Noto Sans Mono CJK KR",
+            "Noto Sans Mono KR",
+            "Noto Mono CJK KR",
+            "Noto Mono KR"
+          ],
+          "languages": [
+            "ko"
+          ]
+        },
+        {
+          "names": [
+            "Noto Sans Mono CJK SC",
+            "Noto Sans Mono SC",
+            "Noto Mono CJK SC",
+            "Noto Mono SC"
+          ],
+          "languages": [
+            "zh-Hans"
+          ]
+        },
+        {
+          "names": [
+            "Noto Sans Mono CJK TC",
+            "Noto Sans Mono TC",
+            "Noto Mono CJK TC",
+            "Noto Mono TC"
+          ],
+          "languages": [
+            "zh-Hant",
+            "zh-Bopo"
           ]
         }
       ],
