@@ -14,6 +14,13 @@
         remote="https://fuchsia.googlesource.com/third_party/github.com/google/fonts"
         remotebranch="upstream/master"
         revision="76d80d204e18c793158aaeb80e524197a333a68a"/>
+    <!-- Last revision prior to deletion of Droid fonts -->
+    <project
+        name="github.com/google/fonts-with-droid"
+        path="github.com/google/fonts-with-droid"
+        remote="https://fuchsia.googlesource.com/third_party/github.com/google/fonts"
+        remotebranch="upstream/master"
+        revision="5fb32282c5969930c4268483ffa5664680bf73c8"/>
     <project
         name="github.com/google/material-design-icons"
         path="github.com/google/material-design-icons"
@@ -26,5 +33,17 @@
         remote="https://fuchsia.googlesource.com/third_party/github.com/googlefonts/noto-cjk"
         remotebranch="upstream/master"
         revision="be6c059ac1587e556e2412b27f5155c8eb3ddbe6"/>
+    <project
+        name="github.com/googlefonts/noto-emoji"
+        path="github.com/googlefonts/noto-emoji"
+        remote="https://fuchsia.googlesource.com/third_party/github.com/googlefonts/noto-emoji"
+        remotebranch="upstream/master"
+        revision="018aa149d622a4fea11f01c61a7207079da301bc"/>
+    <project
+        name="github.com/googlefonts/noto-fonts"
+        path="github.com/googlefonts/noto-fonts"
+        remote="https://fuchsia.googlesource.com/third_party/github.com/googlefonts/noto-fonts"
+        remotebranch="upstream/master"
+        revision="9485798f121a42d33b13d03ac0883ea4173c3d95"/>
   </projects>
 </manifest>

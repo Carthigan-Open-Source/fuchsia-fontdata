@@ -6,6 +6,126 @@
     ]
   },
   {
+    "destination": "alegreyasanssc",
+    "files": [
+      "github.com/google/fonts/ofl/alegreyasanssc/AlegreyaSansSC-Bold.ttf",
+      "github.com/google/fonts/ofl/alegreyasanssc/AlegreyaSansSC-BoldItalic.ttf",
+      "github.com/google/fonts/ofl/alegreyasanssc/AlegreyaSansSC-Italic.ttf",
+      "github.com/google/fonts/ofl/alegreyasanssc/AlegreyaSansSC-Regular.ttf",
+      "github.com/google/fonts/ofl/alegreyasanssc/OFL.txt"
+    ]
+  },
+  {
+    "destination": "cutivemono",
+    "files": [
+      "github.com/google/fonts/ofl/cutivemono/CutiveMono-Regular.ttf",
+      "github.com/google/fonts/ofl/cutivemono/OFL.txt"
+    ]
+  },
+  {
+    "destination": "droidsans",
+    "files": [
+      "github.com/google/fonts-with-droid/apache/droidsans/DroidSans-Bold.ttf",
+      "github.com/google/fonts-with-droid/apache/droidsans/DroidSans-Regular.ttf",
+      "github.com/google/fonts-with-droid/apache/droidsans/LICENSE.txt"
+    ]
+  },
+  {
+    "destination": "droidsansmono",
+    "files": [
+      "github.com/google/fonts-with-droid/apache/droidsansmono/DroidSansMono-Regular.ttf",
+      "github.com/google/fonts-with-droid/apache/droidsans/LICENSE.txt"
+    ]
+  },
+  {
+    "destination": "droidserif",
+    "files": [
+      "github.com/google/fonts-with-droid/apache/droidserif/DroidSerif-Bold.ttf",
+      "github.com/google/fonts-with-droid/apache/droidserif/DroidSerif-BoldItalic.ttf",
+      "github.com/google/fonts-with-droid/apache/droidserif/DroidSerif-Italic.ttf",
+      "github.com/google/fonts-with-droid/apache/droidserif/DroidSerif-Regular.ttf",
+      "github.com/google/fonts-with-droid/apache/droidsans/LICENSE.txt"
+    ]
+  },
+  {
+    "destination": "material",
+    "files": [
+      "github.com/google/material-design-icons/iconfont/MaterialIcons-Regular.ttf",
+      "github.com/google/material-design-icons/LICENSE"
+    ]
+  },
+  {
+    "destination": "noto-cjk",
+    "files": [
+      "github.com/googlefonts/noto-cjk/NotoSansCJK-Black.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSansCJK-Bold.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSansCJK-DemiLight.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSansCJK-Light.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSansCJK-Medium.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSansCJK-Regular.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSansCJK-Thin.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSerifCJK-Black.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSerifCJK-Bold.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSerifCJK-ExtraLight.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSerifCJK-Light.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSerifCJK-Medium.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSerifCJK-Regular.ttc",
+      "github.com/googlefonts/noto-cjk/NotoSerifCJK-SemiBold.ttc",
+      "github.com/googlefonts/noto-cjk/LICENSE"
+    ]
+  },
+  {
+    "destination": "noto-emoji",
+    "files": [
+      "github.com/googlefonts/noto-emoji/fonts/NotoColorEmoji.ttf",
+      "github.com/googlefonts/noto-emoji/fonts/LICENSE"
+    ]
+  },
+  {
+    "destination": "notonaskhui",
+    "files": [
+      "github.com/googlefonts/noto-fonts/unhinted/NotoNaskhArabicUI/NotoNaskhArabicUI-Regular.ttf"
+    ]
+  },
+  {
+    "destination": "notosans",
+    "files": [
+      "github.com/googlefonts/noto-fonts/unhinted/NotoSansArmenian/NotoSansArmenian-Regular.ttf",
+      "github.com/googlefonts/noto-fonts/unhinted/NotoSansEthiopic/NotoSansEthiopic-Regular.ttf",
+      "github.com/googlefonts/noto-fonts/unhinted/NotoSansGeorgian/NotoSansGeorgian-Regular.ttf",
+      "github.com/googlefonts/noto-fonts/unhinted/NotoSansHebrew/NotoSansHebrew-Regular.ttf",
+      "github.com/googlefonts/noto-fonts/unhinted/NotoSansKannada/NotoSansKannada-Regular.ttf",
+      "github.com/googlefonts/noto-fonts/unhinted/NotoSansTelugu/NotoSansTelugu-Regular.ttf",
+      "github.com/googlefonts/noto-fonts/LICENSE"
+    ]
+  },
+  {
+    "destination": "notosansui",
+    "files": [
+      "github.com/googlefonts/noto-fonts/unhinted/NotoSansBengaliUI/NotoSansBengaliUI-Regular.ttf",
+      "github.com/googlefonts/noto-fonts/unhinted/NotoSansDevanagariUI/NotoSansDevanagariUI-Regular.ttf",
+      "github.com/googlefonts/noto-fonts/unhinted/NotoSansGujaratiUI/NotoSansGujaratiUI-Regular.ttf",
+      "github.com/googlefonts/noto-fonts/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-Regular.ttf",
+      "github.com/googlefonts/noto-fonts/unhinted/NotoSansTamilUI/NotoSansTamilUI-Regular.ttf",
+      "github.com/googlefonts/noto-fonts/unhinted/NotoSansThaiUI/NotoSansThaiUI-Regular.ttf",
+      "github.com/googlefonts/noto-fonts/LICENSE"
+    ]
+  },
+  {
+    "destination": "nanumgothic",
+    "files": [
+      "github.com/google/fonts/ofl/nanumgothic/NanumGothic-Regular.ttf",
+      "github.com/google/fonts/ofl/nanumgothic/OFL.txt"
+    ]
+  },
+  {
+    "destination": "quintessential",
+    "files": [
+      "github.com/google/fonts/ofl/quintessential/Quintessential-Regular.ttf",
+      "github.com/google/fonts/ofl/quintessential/OFL.txt"
+    ]
+  },
+  {
     "destination": "roboto",
     "files": [
       "github.com/google/fonts/apache/roboto/Roboto-BlackItalic.ttf",
@@ -62,30 +182,10 @@
     ]
   },
   {
-    "destination": "material",
+    "destination": "shortstack",
     "files": [
-      "github.com/google/material-design-icons/iconfont/MaterialIcons-Regular.ttf",
-      "github.com/google/material-design-icons/LICENSE"
-    ]
-  },
-  {
-    "destination": "noto-cjk",
-    "files": [
-      "github.com/googlefonts/noto-cjk/NotoSansCJK-Black.ttc",
-      "github.com/googlefonts/noto-cjk/NotoSansCJK-Bold.ttc",
-      "github.com/googlefonts/noto-cjk/NotoSansCJK-DemiLight.ttc",
-      "github.com/googlefonts/noto-cjk/NotoSansCJK-Light.ttc",
-      "github.com/googlefonts/noto-cjk/NotoSansCJK-Medium.ttc",
-      "github.com/googlefonts/noto-cjk/NotoSansCJK-Regular.ttc",
-      "github.com/googlefonts/noto-cjk/NotoSansCJK-Thin.ttc",
-      "github.com/googlefonts/noto-cjk/NotoSerifCJK-Black.ttc",
-      "github.com/googlefonts/noto-cjk/NotoSerifCJK-Bold.ttc",
-      "github.com/googlefonts/noto-cjk/NotoSerifCJK-ExtraLight.ttc",
-      "github.com/googlefonts/noto-cjk/NotoSerifCJK-Light.ttc",
-      "github.com/googlefonts/noto-cjk/NotoSerifCJK-Medium.ttc",
-      "github.com/googlefonts/noto-cjk/NotoSerifCJK-Regular.ttc",
-      "github.com/googlefonts/noto-cjk/NotoSerifCJK-SemiBold.ttc",
-      "github.com/googlefonts/noto-cjk/LICENSE"
+      "github.com/google/fonts/ofl/shortstack/ShortStack-Regular.ttf",
+      "github.com/google/fonts/ofl/shortstack/OFL.txt"
     ]
   }
 ]
