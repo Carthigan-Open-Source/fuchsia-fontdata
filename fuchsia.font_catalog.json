@@ -186,10 +186,61 @@
       "aliases": [
         {
           "names": [
+            "Noto Sans CJK"
+          ]
+        },
+        {
+          "names": [
             "Noto Sans Armenian"
           ],
           "languages": [
             "hy"
+          ]
+        },
+        {
+          "names": [
+            "Noto Sans CJK HK",
+            "Noto Sans HK"
+          ],
+          "languages": [
+            "zh-HK"
+          ]
+        },
+        {
+          "names": [
+            "Noto Sans CJK JP",
+            "Noto Sans JP"
+          ],
+          "languages": [
+            "ja"
+          ]
+        },
+        {
+          "names": [
+            "Noto Sans CJK KR",
+            "Noto Sans KR"
+          ],
+          "languages": [
+            "ko"
+          ]
+        },
+        {
+          "names": [
+            "Noto Sans CJK SC",
+            "Noto Sans SC"
+          ],
+          "languages": [
+            "zh-Hans"
+          ]
+        },
+        {
+          "names": [
+            "Noto Sans CJK TC",
+            "Noto Sans TC"
+          ],
+          "languages": [
+            "zh-Hant",
+            "zh-Bopo"
           ]
         },
         {
@@ -260,128 +311,6 @@
             }
           ]
         },
-        {
-          "file_name": "NotoSansEthiopic-Regular.ttf",
-          "typefaces": [
-            {
-              "languages": [
-                "am",
-                "gez",
-                "om",
-                "ti",
-                "wal",
-                "tig",
-                "byn"
-              ]
-            }
-          ]
-        },
-        {
-          "file_name": "NotoSansGeorgian-Regular.ttf",
-          "typefaces": [
-            {
-              "languages": [
-                "ka",
-                "xmf",
-                "lzz"
-              ]
-            }
-          ]
-        },
-        {
-          "file_name": "NotoSansHebrew-Regular.ttf",
-          "typefaces": [
-            {
-              "languages": [
-                "he",
-                "yi",
-                "jrb",
-                "jpr",
-                "sam"
-              ]
-            }
-          ]
-        },
-        {
-          "file_name": "NotoSansKannada-Regular.ttf",
-          "typefaces": [
-            {
-              "languages": [
-                "kn",
-                "tcy"
-              ]
-            }
-          ]
-        },
-        {
-          "file_name": "NotoSansTelugu-Regular.ttf",
-          "typefaces": [
-            {
-              "languages": [
-                "te",
-                "lmn",
-                "gon",
-                "wbq"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "$comment": "TODO(kpozin): Unify Noto Sans and Noto Sans CJK using aliases",
-      "name": "Noto Sans CJK",
-      "aliases": [
-        {
-          "names": [
-            "Noto Sans CJK HK",
-            "Noto Sans HK"
-          ],
-          "languages": [
-            "zh-HK"
-          ]
-        },
-        {
-          "names": [
-            "Noto Sans CJK JP",
-            "Noto Sans JP"
-          ],
-          "languages": [
-            "ja"
-          ]
-        },
-        {
-          "names": [
-            "Noto Sans CJK KR",
-            "Noto Sans KR"
-          ],
-          "languages": [
-            "ko"
-          ]
-        },
-        {
-          "names": [
-            "Noto Sans CJK SC",
-            "Noto Sans SC"
-          ],
-          "languages": [
-            "zh-Hans"
-          ]
-        },
-        {
-          "names": [
-            "Noto Sans CJK TC",
-            "Noto Sans TC"
-          ],
-          "languages": [
-            "zh-Hant",
-            "zh-Bopo"
-          ]
-        }
-      ],
-      "fallback": true,
-      "generic_family": "sans-serif",
-      "assets": [
         {
           "file_name": "NotoSansCJK-Black.ttc",
           "typefaces": [
@@ -663,12 +592,83 @@
               "weight": 100
             }
           ]
+        },
+        {
+          "file_name": "NotoSansEthiopic-Regular.ttf",
+          "typefaces": [
+            {
+              "languages": [
+                "am",
+                "gez",
+                "om",
+                "ti",
+                "wal",
+                "tig",
+                "byn"
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansGeorgian-Regular.ttf",
+          "typefaces": [
+            {
+              "languages": [
+                "ka",
+                "xmf",
+                "lzz"
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansHebrew-Regular.ttf",
+          "typefaces": [
+            {
+              "languages": [
+                "he",
+                "yi",
+                "jrb",
+                "jpr",
+                "sam"
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansKannada-Regular.ttf",
+          "typefaces": [
+            {
+              "languages": [
+                "kn",
+                "tcy"
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansTelugu-Regular.ttf",
+          "typefaces": [
+            {
+              "languages": [
+                "te",
+                "lmn",
+                "gon",
+                "wbq"
+              ]
+            }
+          ]
         }
       ]
     },
     {
-      "name": "Noto Sans Mono CJK",
+      "name": "Noto Sans Mono",
       "aliases": [
+        {
+          "names": [
+            "Noto Sans Mono CJK"
+          ]
+        },
         {
           "names": [
             "Noto Mono CJK",
@@ -871,9 +871,13 @@
       ]
     },
     {
-      "$comment": "TODO(kpozin): Move into Noto Serif, add aliases",
-      "name": "Noto Serif CJK",
+      "name": "Noto Serif",
       "aliases": [
+        {
+          "names": [
+            "Noto Serif CJK"
+          ]
+        },
         {
           "names": [
             "Noto Serif CJK HK",
