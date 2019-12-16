@@ -69,7 +69,7 @@
           ]
         },
         {
-          "file_name": "DroidSans.ttf",
+          "file_name": "DroidSans-Regular.ttf",
           "typefaces": [
             {}
           ]
@@ -83,7 +83,7 @@
       "generic_family": "monospace",
       "assets": [
         {
-          "file_name": "DroidSansMono.ttf",
+          "file_name": "DroidSansMono-Regular.ttf",
           "typefaces": [
             {}
           ]
@@ -131,7 +131,7 @@
       "generic_family": "sans-serif",
       "assets": [
         {
-          "file_name": "NanumGothic.ttf",
+          "file_name": "NanumGothic-Regular.ttf",
           "typefaces": [
             {
               "languages": [
