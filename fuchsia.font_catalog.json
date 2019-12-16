@@ -100,7 +100,31 @@
           "file_name": "DroidSerif-Bold.ttf",
           "typefaces": [
             {
+              "weight": 700
             }
+          ]
+        },
+        {
+          "file_name": "DroidSerif-BoldItalic.ttf",
+          "typefaces": [
+            {
+              "weight": 700,
+              "slant": "italic"
+            }
+          ]
+        },
+        {
+          "file_name": "DroidSerif-Italic.ttf",
+          "typefaces": [
+            {
+              "slant": "italic"
+            }
+          ]
+        },
+        {
+          "file_name": "DroidSerif-Regular.ttf",
+          "typefaces": [
+            {}
           ]
         }
       ]
