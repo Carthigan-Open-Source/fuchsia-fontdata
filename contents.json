@@ -78,6 +78,7 @@
     "destination": "noto-emoji",
     "files": [
       "github.com/googlefonts/noto-emoji/fonts/NotoColorEmoji.ttf",
+      "github.com/googlefonts/noto-emoji/fonts/NotoColorEmoji.v121.ttf",
       "github.com/googlefonts/noto-emoji/fonts/LICENSE"
     ]
   },

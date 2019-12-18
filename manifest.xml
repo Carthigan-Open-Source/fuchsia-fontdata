@@ -37,8 +37,8 @@
         name="github.com/googlefonts/noto-emoji"
         path="github.com/googlefonts/noto-emoji"
         remote="https://fuchsia.googlesource.com/third_party/github.com/googlefonts/noto-emoji"
-        remotebranch="upstream/master"
-        revision="018aa149d622a4fea11f01c61a7207079da301bc"/>
+        remotebranch="master"
+        revision="3a33d7d0c4f1bc1d7b309a3a100c811db78f821f"/>
     <project
         name="github.com/googlefonts/noto-fonts"
         path="github.com/googlefonts/noto-fonts"
