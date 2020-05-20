@@ -55,6 +55,13 @@
     ]
   },
   {
+    "destination": "motoya-l-cedar",
+    "files": [
+      "motoya/MTLc3m.ttf",
+      "motoya/LICENSE.txt"
+    ]
+  },
+  {
     "destination": "noto-cjk",
     "files": [
       "github.com/googlefonts/noto-cjk/NotoSansCJK-Black.ttc",

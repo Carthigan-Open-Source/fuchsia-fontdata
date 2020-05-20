@@ -46,4 +46,9 @@
         remotebranch="upstream/master"
         revision="9485798f121a42d33b13d03ac0883ea4173c3d95"/>
   </projects>
+  <packages>
+    <package name="fuchsia/third_party/fonts/motoya"
+        version="cJcbV0qnCRURgjEPsjIumkW7JJZqFi4SRl2sDJ53fTkC"
+        path="motoya"/>
+  </packages>
 </manifest>

@@ -150,6 +150,34 @@
       ]
     },
     {
+      "$comment": "Legacy Japanese font",
+      "name": "Motoya L Cedar W3 mono",
+      "fallback": true,
+      "generic_family": "monospace",
+      "aliases": [
+        {
+          "names": [
+            "Kosugi",
+            "Motoya L Cedar",
+            "Motoya L Cedar mono"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file_name": "MTLc3m.ttf",
+          "typefaces": [
+            {
+              "languages": [
+                "ja",
+                "en"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "Nanum Gothic",
       "fallback": true,
       "generic_family": "sans-serif",
