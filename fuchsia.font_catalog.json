@@ -879,11 +879,17 @@
       "aliases": [
         {
           "names": [
+            "Noto Sans Bengali",
             "Noto Sans Bengali UI",
+            "Noto Sans Devanagari",
             "Noto Sans Devanagari UI",
+            "Noto Sans Gujarati",
             "Noto Sans Gujarati UI",
+            "Noto Sans Malayalam",
             "Noto Sans Malayalam UI",
+            "Noto Sans Tamil",
             "Noto Sans Tamil UI",
+            "Noto Sans Thai",
             "Noto Sans Thai UI"
           ],
           "$comment": "There are 63 languages written using Devanagari, and we can't reasonably list them on every Devanagari file. Instead, we need to support script tags (und-Deva) in `languages`."
