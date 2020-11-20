@@ -564,9 +564,9 @@
           "file_name": "NotoSansCJK-Regular.ttc",
           "typefaces": [
             {
-              "index": 0,
+              "index": 1,
               "languages": [
-                "ja"
+                "ko"
               ]
             }
           ]
