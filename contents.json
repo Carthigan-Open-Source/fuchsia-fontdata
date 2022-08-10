@@ -136,57 +136,57 @@
   {
     "destination": "roboto",
     "files": [
-      "github.com/google/fonts/apache/roboto/Roboto-BlackItalic.ttf",
-      "github.com/google/fonts/apache/roboto/Roboto-Black.ttf",
-      "github.com/google/fonts/apache/roboto/Roboto-BoldItalic.ttf",
-      "github.com/google/fonts/apache/roboto/Roboto-Bold.ttf",
-      "github.com/google/fonts/apache/roboto/Roboto-Italic.ttf",
-      "github.com/google/fonts/apache/roboto/Roboto-LightItalic.ttf",
-      "github.com/google/fonts/apache/roboto/Roboto-Light.ttf",
-      "github.com/google/fonts/apache/roboto/Roboto-MediumItalic.ttf",
-      "github.com/google/fonts/apache/roboto/Roboto-Medium.ttf",
-      "github.com/google/fonts/apache/roboto/Roboto-Regular.ttf",
-      "github.com/google/fonts/apache/roboto/Roboto-ThinItalic.ttf",
-      "github.com/google/fonts/apache/roboto/Roboto-Thin.ttf",
+      "github.com/google/fonts/apache/roboto/static/Roboto-BlackItalic.ttf",
+      "github.com/google/fonts/apache/roboto/static/Roboto-Black.ttf",
+      "github.com/google/fonts/apache/roboto/static/Roboto-BoldItalic.ttf",
+      "github.com/google/fonts/apache/roboto/static/Roboto-Bold.ttf",
+      "github.com/google/fonts/apache/roboto/static/Roboto-Italic.ttf",
+      "github.com/google/fonts/apache/roboto/static/Roboto-LightItalic.ttf",
+      "github.com/google/fonts/apache/roboto/static/Roboto-Light.ttf",
+      "github.com/google/fonts/apache/roboto/static/Roboto-MediumItalic.ttf",
+      "github.com/google/fonts/apache/roboto/static/Roboto-Medium.ttf",
+      "github.com/google/fonts/apache/roboto/static/Roboto-Regular.ttf",
+      "github.com/google/fonts/apache/roboto/static/Roboto-ThinItalic.ttf",
+      "github.com/google/fonts/apache/roboto/static/Roboto-Thin.ttf",
       "github.com/google/fonts/apache/roboto/LICENSE.txt"
     ]
   },
   {
     "destination": "robotocondensed",
     "files": [
-      "github.com/google/fonts/apache/robotocondensed/RobotoCondensed-BoldItalic.ttf",
-      "github.com/google/fonts/apache/robotocondensed/RobotoCondensed-Bold.ttf",
-      "github.com/google/fonts/apache/robotocondensed/RobotoCondensed-Italic.ttf",
-      "github.com/google/fonts/apache/robotocondensed/RobotoCondensed-LightItalic.ttf",
-      "github.com/google/fonts/apache/robotocondensed/RobotoCondensed-Light.ttf",
-      "github.com/google/fonts/apache/robotocondensed/RobotoCondensed-Regular.ttf",
-      "github.com/google/fonts/apache/robotocondensed/LICENSE.txt"
+      "github.com/google/fonts/apache/roboto/static/RobotoCondensed-BoldItalic.ttf",
+      "github.com/google/fonts/apache/roboto/static/RobotoCondensed-Bold.ttf",
+      "github.com/google/fonts/apache/roboto/static/RobotoCondensed-Italic.ttf",
+      "github.com/google/fonts/apache/roboto/static/RobotoCondensed-LightItalic.ttf",
+      "github.com/google/fonts/apache/roboto/static/RobotoCondensed-Light.ttf",
+      "github.com/google/fonts/apache/roboto/static/RobotoCondensed-Regular.ttf",
+      "github.com/google/fonts/apache/roboto/LICENSE.txt"
     ]
   },
   {
     "destination": "robotomono",
     "files": [
-      "github.com/google/fonts/apache/robotomono/RobotoMono-BoldItalic.ttf",
-      "github.com/google/fonts/apache/robotomono/RobotoMono-Bold.ttf",
-      "github.com/google/fonts/apache/robotomono/RobotoMono-Italic.ttf",
-      "github.com/google/fonts/apache/robotomono/RobotoMono-LightItalic.ttf",
-      "github.com/google/fonts/apache/robotomono/RobotoMono-Light.ttf",
-      "github.com/google/fonts/apache/robotomono/RobotoMono-MediumItalic.ttf",
-      "github.com/google/fonts/apache/robotomono/RobotoMono-Medium.ttf",
-      "github.com/google/fonts/apache/robotomono/RobotoMono-Regular.ttf",
-      "github.com/google/fonts/apache/robotomono/RobotoMono-ThinItalic.ttf",
-      "github.com/google/fonts/apache/robotomono/RobotoMono-Thin.ttf",
-      "github.com/google/fonts/apache/robotomono/LICENSE.txt"
+      "github.com/google/fonts-with-static/apache/robotomono/static/RobotoMono-BoldItalic.ttf",
+      "github.com/google/fonts-with-static/apache/robotomono/static/RobotoMono-Bold.ttf",
+      "github.com/google/fonts-with-static/apache/robotomono/static/RobotoMono-Italic.ttf",
+      "github.com/google/fonts-with-static/apache/robotomono/static/RobotoMono-LightItalic.ttf",
+      "github.com/google/fonts-with-static/apache/robotomono/static/RobotoMono-Light.ttf",
+      "github.com/google/fonts-with-static/apache/robotomono/static/RobotoMono-MediumItalic.ttf",
+      "github.com/google/fonts-with-static/apache/robotomono/static/RobotoMono-Medium.ttf",
+      "github.com/google/fonts-with-static/apache/robotomono/static/RobotoMono-Regular.ttf",
+      "github.com/google/fonts-with-static/apache/robotomono/static/RobotoMono-ThinItalic.ttf",
+      "github.com/google/fonts-with-static/apache/robotomono/static/RobotoMono-Thin.ttf",
+      "github.com/google/fonts-with-static/apache/robotomono/LICENSE.txt"
     ]
   },
   {
     "destination": "robotoslab",
     "files": [
-      "github.com/google/fonts/apache/robotoslab/RobotoSlab-Bold.ttf",
-      "github.com/google/fonts/apache/robotoslab/RobotoSlab-Light.ttf",
-      "github.com/google/fonts/apache/robotoslab/RobotoSlab-Regular.ttf",
-      "github.com/google/fonts/apache/robotoslab/RobotoSlab-Thin.ttf",
-      "github.com/google/fonts/apache/robotoslab/LICENSE.txt"
+      "github.com/google/fonts-with-static/apache/robotoslab/static/RobotoSlab-Bold.ttf",
+      "github.com/google/fonts-with-static/apache/robotoslab/static/RobotoSlab-Light.ttf",
+      "github.com/google/fonts-with-static/apache/robotoslab/static/RobotoSlab-Regular.ttf",
+      "github.com/google/fonts-with-static/apache/robotoslab/static/RobotoSlab-Thin.ttf",
+      "github.com/google/fonts-with-static/apache/robotoslab/LICENSE.txt"
     ]
   },
   {

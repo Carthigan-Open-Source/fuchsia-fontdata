@@ -13,7 +13,14 @@
         path="github.com/google/fonts"
         remote="https://fuchsia.googlesource.com/third_party/github.com/google/fonts"
         remotebranch="upstream/master"
-        revision="76d80d204e18c793158aaeb80e524197a333a68a"/>
+        revision="ff11ed915971ee26c88f442f37308142d4217979"/>
+    <!-- Last revision prior to deletion of static fonts -->
+    <project
+        name="github.com/google/fonts-with-static"
+        path="github.com/google/fonts-with-static"
+        remote="https://fuchsia.googlesource.com/third_party/github.com/google/fonts"
+        remotebranch="upstream/master"
+        revision="10a708073179c32928eb894e53465fca8106772f"/>    
     <!-- Last revision prior to deletion of Droid fonts -->
     <project
         name="github.com/google/fonts-with-droid"
