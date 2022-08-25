@@ -57,5 +57,12 @@
     <package name="fuchsia/third_party/fonts/motoya"
         version="cJcbV0qnCRURgjEPsjIumkW7JJZqFi4SRl2sDJ53fTkC"
         path="motoya"/>
+    <!--
+        Roboto is currently being built locally by Fuchsia developers and uploaded to CIPD.
+        See go/fuchsia-roboto-cipd for build and upload instructions.
+    -->
+    <package name="fuchsia/third_party/fonts/roboto"
+        version="5Zckzil4rexGpCMeiTkaidYLdcNJHgjTPGiJzFXIcWMC"
+        path="roboto"/>
   </packages>
 </manifest>

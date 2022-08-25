@@ -136,31 +136,31 @@
   {
     "destination": "roboto",
     "files": [
-      "github.com/google/fonts/apache/roboto/static/Roboto-BlackItalic.ttf",
-      "github.com/google/fonts/apache/roboto/static/Roboto-Black.ttf",
-      "github.com/google/fonts/apache/roboto/static/Roboto-BoldItalic.ttf",
-      "github.com/google/fonts/apache/roboto/static/Roboto-Bold.ttf",
-      "github.com/google/fonts/apache/roboto/static/Roboto-Italic.ttf",
-      "github.com/google/fonts/apache/roboto/static/Roboto-LightItalic.ttf",
-      "github.com/google/fonts/apache/roboto/static/Roboto-Light.ttf",
-      "github.com/google/fonts/apache/roboto/static/Roboto-MediumItalic.ttf",
-      "github.com/google/fonts/apache/roboto/static/Roboto-Medium.ttf",
-      "github.com/google/fonts/apache/roboto/static/Roboto-Regular.ttf",
-      "github.com/google/fonts/apache/roboto/static/Roboto-ThinItalic.ttf",
-      "github.com/google/fonts/apache/roboto/static/Roboto-Thin.ttf",
-      "github.com/google/fonts/apache/roboto/LICENSE.txt"
+      "roboto/Roboto-BlackItalic.ttf",
+      "roboto/Roboto-Black.ttf",
+      "roboto/Roboto-BoldItalic.ttf",
+      "roboto/Roboto-Bold.ttf",
+      "roboto/Roboto-Italic.ttf",
+      "roboto/Roboto-LightItalic.ttf",
+      "roboto/Roboto-Light.ttf",
+      "roboto/Roboto-MediumItalic.ttf",
+      "roboto/Roboto-Medium.ttf",
+      "roboto/Roboto-Regular.ttf",
+      "roboto/Roboto-ThinItalic.ttf",
+      "roboto/Roboto-Thin.ttf",
+      "roboto/LICENSE.txt"
     ]
   },
   {
     "destination": "robotocondensed",
     "files": [
-      "github.com/google/fonts/apache/roboto/static/RobotoCondensed-BoldItalic.ttf",
-      "github.com/google/fonts/apache/roboto/static/RobotoCondensed-Bold.ttf",
-      "github.com/google/fonts/apache/roboto/static/RobotoCondensed-Italic.ttf",
-      "github.com/google/fonts/apache/roboto/static/RobotoCondensed-LightItalic.ttf",
-      "github.com/google/fonts/apache/roboto/static/RobotoCondensed-Light.ttf",
-      "github.com/google/fonts/apache/roboto/static/RobotoCondensed-Regular.ttf",
-      "github.com/google/fonts/apache/roboto/LICENSE.txt"
+      "roboto/RobotoCondensed-BoldItalic.ttf",
+      "roboto/RobotoCondensed-Bold.ttf",
+      "roboto/RobotoCondensed-Italic.ttf",
+      "roboto/RobotoCondensed-LightItalic.ttf",
+      "roboto/RobotoCondensed-Light.ttf",
+      "roboto/RobotoCondensed-Regular.ttf",
+      "roboto/LICENSE.txt"
     ]
   },
   {
