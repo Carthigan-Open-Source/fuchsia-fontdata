@@ -47,11 +47,11 @@
         remotebranch="master"
         revision="9e54fdac4229639acb90d6b564db46613a0094e7"/>
     <project
-        name="github.com/googlefonts/noto-fonts"
-        path="github.com/googlefonts/noto-fonts"
+        name="github.com/notofonts/noto-fonts"
+        path="github.com/notofonts/noto-fonts"
         remote="https://fuchsia.googlesource.com/third_party/github.com/googlefonts/noto-fonts"
         remotebranch="upstream/master"
-        revision="9485798f121a42d33b13d03ac0883ea4173c3d95"/>
+        revision="2725c70baa8b0176c7577093ba1fc6179aa79478"/>
   </projects>
   <packages>
     <package name="fuchsia/third_party/fonts/motoya"

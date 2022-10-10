@@ -1123,6 +1123,46 @@
       ]
     },
     {
+      "name": "Noto Sans Symbols",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "aliases": [
+        {
+          "names": [
+            "Noto Sans Symbol"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file_name": "NotoSansSymbols-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans Symbols 2",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "aliases": [
+        {
+          "names": [
+            "Noto Sans Symbol 2"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file_name": "NotoSansSymbols2-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
       "name": "Noto Sans Telugu",
       "fallback": true,
       "generic_family": "sans-serif",

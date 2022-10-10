@@ -92,31 +92,33 @@
   {
     "destination": "notonaskhui",
     "files": [
-      "github.com/googlefonts/noto-fonts/unhinted/NotoNaskhArabicUI/NotoNaskhArabicUI-Regular.ttf"
+      "github.com/notofonts/noto-fonts/unhinted/ttf/NotoNaskhArabicUI/NotoNaskhArabicUI-Regular.ttf"
     ]
   },
   {
     "destination": "notosans",
     "files": [
-      "github.com/googlefonts/noto-fonts/unhinted/NotoSansArmenian/NotoSansArmenian-Regular.ttf",
-      "github.com/googlefonts/noto-fonts/unhinted/NotoSansEthiopic/NotoSansEthiopic-Regular.ttf",
-      "github.com/googlefonts/noto-fonts/unhinted/NotoSansGeorgian/NotoSansGeorgian-Regular.ttf",
-      "github.com/googlefonts/noto-fonts/unhinted/NotoSansHebrew/NotoSansHebrew-Regular.ttf",
-      "github.com/googlefonts/noto-fonts/unhinted/NotoSansKannada/NotoSansKannada-Regular.ttf",
-      "github.com/googlefonts/noto-fonts/unhinted/NotoSansTelugu/NotoSansTelugu-Regular.ttf",
-      "github.com/googlefonts/noto-fonts/LICENSE"
+      "github.com/notofonts/noto-fonts/unhinted/ttf/NotoSansArmenian/NotoSansArmenian-Regular.ttf",
+      "github.com/notofonts/noto-fonts/unhinted/ttf/NotoSansEthiopic/NotoSansEthiopic-Regular.ttf",
+      "github.com/notofonts/noto-fonts/unhinted/ttf/NotoSansGeorgian/NotoSansGeorgian-Regular.ttf",
+      "github.com/notofonts/noto-fonts/unhinted/ttf/NotoSansHebrew/NotoSansHebrew-Regular.ttf",
+      "github.com/notofonts/noto-fonts/unhinted/ttf/NotoSansKannada/NotoSansKannada-Regular.ttf",
+      "github.com/notofonts/noto-fonts/unhinted/ttf/NotoSansSymbols/NotoSansSymbols-Regular.ttf",
+      "github.com/notofonts/noto-fonts/unhinted/ttf/NotoSansSymbols2/NotoSansSymbols2-Regular.ttf",
+      "github.com/notofonts/noto-fonts/unhinted/ttf/NotoSansTelugu/NotoSansTelugu-Regular.ttf",
+      "github.com/notofonts/noto-fonts/LICENSE"
     ]
   },
   {
     "destination": "notosansui",
     "files": [
-      "github.com/googlefonts/noto-fonts/unhinted/NotoSansBengaliUI/NotoSansBengaliUI-Regular.ttf",
-      "github.com/googlefonts/noto-fonts/unhinted/NotoSansDevanagariUI/NotoSansDevanagariUI-Regular.ttf",
-      "github.com/googlefonts/noto-fonts/unhinted/NotoSansGujaratiUI/NotoSansGujaratiUI-Regular.ttf",
-      "github.com/googlefonts/noto-fonts/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-Regular.ttf",
-      "github.com/googlefonts/noto-fonts/unhinted/NotoSansTamilUI/NotoSansTamilUI-Regular.ttf",
-      "github.com/googlefonts/noto-fonts/unhinted/NotoSansThaiUI/NotoSansThaiUI-Regular.ttf",
-      "github.com/googlefonts/noto-fonts/LICENSE"
+      "github.com/notofonts/noto-fonts/unhinted/ttf/NotoSansBengaliUI/NotoSansBengaliUI-Regular.ttf",
+      "github.com/notofonts/noto-fonts/unhinted/ttf/NotoSansDevanagariUI/NotoSansDevanagariUI-Regular.ttf",
+      "github.com/notofonts/noto-fonts/unhinted/ttf/NotoSansGujaratiUI/NotoSansGujaratiUI-Regular.ttf",
+      "github.com/notofonts/noto-fonts/unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-Regular.ttf",
+      "github.com/notofonts/noto-fonts/unhinted/ttf/NotoSansTamilUI/NotoSansTamilUI-Regular.ttf",
+      "github.com/notofonts/noto-fonts/unhinted/ttf/NotoSansThaiUI/NotoSansThaiUI-Regular.ttf",
+      "github.com/notofonts/noto-fonts/LICENSE"
     ]
   },
   {
