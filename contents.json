@@ -16,6 +16,26 @@
     ]
   },
   {
+    "destination": "arimo",
+    "files": [
+      "github.com/google/fonts-with-static/apache/arimo/static/Arimo-BoldItalic.ttf",
+      "github.com/google/fonts-with-static/apache/arimo/static/Arimo-Bold.ttf",
+      "github.com/google/fonts-with-static/apache/arimo/static/Arimo-Italic.ttf",
+      "github.com/google/fonts-with-static/apache/arimo/static/Arimo-Regular.ttf",
+      "github.com/google/fonts-with-static/apache/arimo/LICENSE.txt"
+    ]
+  },
+  {
+    "destination": "cousine",
+    "files": [
+      "github.com/google/fonts-with-static/apache/cousine/Cousine-BoldItalic.ttf",
+      "github.com/google/fonts-with-static/apache/cousine/Cousine-Bold.ttf",
+      "github.com/google/fonts-with-static/apache/cousine/Cousine-Italic.ttf",
+      "github.com/google/fonts-with-static/apache/cousine/Cousine-Regular.ttf",
+      "github.com/google/fonts-with-static/apache/cousine/LICENSE.txt"
+    ]
+  },
+  {
     "destination": "cutivemono",
     "files": [
       "github.com/google/fonts/ofl/cutivemono/CutiveMono-Regular.ttf",
@@ -196,6 +216,16 @@
     "files": [
       "github.com/google/fonts/ofl/shortstack/ShortStack-Regular.ttf",
       "github.com/google/fonts/ofl/shortstack/OFL.txt"
+    ]
+  },
+  {
+    "destination": "tinos",
+    "files": [
+      "github.com/google/fonts-with-static/apache/tinos/Tinos-BoldItalic.ttf",
+      "github.com/google/fonts-with-static/apache/tinos/Tinos-Bold.ttf",
+      "github.com/google/fonts-with-static/apache/tinos/Tinos-Italic.ttf",
+      "github.com/google/fonts-with-static/apache/tinos/Tinos-Regular.ttf",
+      "github.com/google/fonts-with-static/apache/tinos/LICENSE.txt"
     ]
   }
 ]

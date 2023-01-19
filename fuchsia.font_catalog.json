@@ -41,6 +41,98 @@
       ]
     },
     {
+      "$comment": "Metric-compatible substitute for Arial",
+      "name": "Arimo",
+      "aliases": [
+        {
+          "names": [
+            "Arial"
+          ]
+        }
+      ],
+      "fallback": false,
+      "generic_family": "sans-serif",
+      "assets": [
+        {
+          "file_name": "Arimo-Bold.ttf",
+          "typefaces": [
+            {
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "Arimo-BoldItalic.ttf",
+          "typefaces": [
+            {
+              "slant": "italic",
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "Arimo-Italic.ttf",
+          "typefaces": [
+            {
+              "slant": "italic"
+            }
+          ]
+        },
+        {
+          "file_name": "Arimo-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "$comment": "Metric-compatible substitute for Courier New",
+      "name": "Cousine",
+      "aliases": [
+        {
+          "names": [
+            "Courier New"
+          ]
+        }
+      ],
+      "fallback": false,
+      "generic_family": "monospace",
+      "assets": [
+        {
+          "file_name": "Cousine-Bold.ttf",
+          "typefaces": [
+            {
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "Cousine-BoldItalic.ttf",
+          "typefaces": [
+            {
+              "slant": "italic",
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "Cousine-Italic.ttf",
+          "typefaces": [
+            {
+              "slant": "italic"
+            }
+          ]
+        },
+        {
+          "file_name": "Cousine-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
       "$comment": "Used for CaptionFontFamily.MonospacedSerif",
       "name": "Cutive Mono",
       "fallback": false,
@@ -1951,6 +2043,52 @@
       "assets": [
         {
           "file_name": "ShortStack-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "$comment": "Metric-compatible substitute for Times New Roman",
+      "name": "Tinos",
+      "aliases": [
+        {
+          "names": [
+            "Times New Roman"
+          ]
+        }
+      ],
+      "fallback": false,
+      "generic_family": "sans-serif",
+      "assets": [
+        {
+          "file_name": "Tinos-Bold.ttf",
+          "typefaces": [
+            {
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "Tinos-BoldItalic.ttf",
+          "typefaces": [
+            {
+              "slant": "italic",
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "Tinos-Italic.ttf",
+          "typefaces": [
+            {
+              "slant": "italic"
+            }
+          ]
+        },
+        {
+          "file_name": "Tinos-Regular.ttf",
           "typefaces": [
             {}
           ]
