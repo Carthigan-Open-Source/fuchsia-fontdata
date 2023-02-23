@@ -3,7 +3,15 @@
 # Use of this source code is governed by a BSD-style license that can be
 # found in the LICENSE file.
 
-"""Copies files from checkout dir to staging dir based on contents.json."""
+"""Copies files from checkout dir to staging dir based on contents.json.
+
+Invoke from the checkout directory (the directory that contains .jiri_root).
+
+Example:
+   ./fontdata/simulate_staging.py $HOME/tmp/staging-dir
+
+Once done, the directory contains the staged files ready for upload.
+"""
 
 import argparse
 import json
@@ -19,11 +27,13 @@ def main():
   parser.add_argument('staging_dir', metavar='staging-dir', type=str)
   parser.add_argument('--checkout-dir', type=str, default='.',
                       help='Path to jiri checkout directory. Defaults to current working directory.')
+  parser.add_argument('--contents-path', type=str, default='fontdata',
+                      help='directory path to contents.json, relative to checkout dir')
   args = parser.parse_args()
 
   staging_dir = Path(args.staging_dir).resolve()
   checkout_dir = Path(args.checkout_dir).resolve()
-  contents_path = checkout_dir.joinpath('contents.json')
+  contents_path = checkout_dir.joinpath(args.contents_path, 'contents.json')
   with open(contents_path, 'r') as file:
     contents = json.load(file)
     for bundle in contents:
