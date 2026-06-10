@@ -13,7 +13,7 @@ import glob
 import json
 import os
 import re
-from distutils import dir_util
+import shutil
 
 FONT_EXTENSIONS = frozenset([".ttf", ".ttc", ".otf"])
 """Supported font file extensions."""
@@ -23,7 +23,7 @@ SAFE_NAME_PATTERN = re.compile(r'[^a-z0-9\-]')
 
 
 def copy_all_staging_files(staging_dir, output_dir):
-  dir_util.copy_tree(staging_dir, output_dir, update=True)
+  shutil.copytree(staging_dir, output_dir, dirs_exist_ok=True)
 
 
 def to_safe_name(file_name):
