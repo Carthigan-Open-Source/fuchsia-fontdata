@@ -1,0 +1,2099 @@
+{
+  "$schema": "http://fuchsia.com/src/fonts/tools/schemas/font_catalog.schema.json",
+  "version": "1",
+  "families": [
+    {
+      "$comment": "Used for CaptionFontFamily.SmallCapitals",
+      "name": "Alegreya Sans SC",
+      "fallback": false,
+      "assets": [
+        {
+          "file_name": "AlegreyaSansSC-Bold.ttf",
+          "typefaces": [
+            {
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "AlegreyaSansSC-BoldItalic.ttf",
+          "typefaces": [
+            {
+              "slant": "italic",
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "AlegreyaSansSC-Italic.ttf",
+          "typefaces": [
+            {
+              "slant": "italic"
+            }
+          ]
+        },
+        {
+          "file_name": "AlegreyaSansSC-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "$comment": "Metric-compatible substitute for Arial",
+      "name": "Arimo",
+      "aliases": [
+        {
+          "names": [
+            "Arial"
+          ]
+        }
+      ],
+      "fallback": false,
+      "generic_family": "sans-serif",
+      "assets": [
+        {
+          "file_name": "Arimo-Bold.ttf",
+          "typefaces": [
+            {
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "Arimo-BoldItalic.ttf",
+          "typefaces": [
+            {
+              "slant": "italic",
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "Arimo-Italic.ttf",
+          "typefaces": [
+            {
+              "slant": "italic"
+            }
+          ]
+        },
+        {
+          "file_name": "Arimo-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "$comment": "Metric-compatible substitute for Courier New",
+      "name": "Cousine",
+      "aliases": [
+        {
+          "names": [
+            "Courier New"
+          ]
+        }
+      ],
+      "fallback": false,
+      "generic_family": "monospace",
+      "assets": [
+        {
+          "file_name": "Cousine-Bold.ttf",
+          "typefaces": [
+            {
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "Cousine-BoldItalic.ttf",
+          "typefaces": [
+            {
+              "slant": "italic",
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "Cousine-Italic.ttf",
+          "typefaces": [
+            {
+              "slant": "italic"
+            }
+          ]
+        },
+        {
+          "file_name": "Cousine-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "$comment": "Used for CaptionFontFamily.MonospacedSerif",
+      "name": "Cutive Mono",
+      "fallback": false,
+      "generic_family": "monospace",
+      "assets": [
+        {
+          "file_name": "CutiveMono-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "$comment": "May be used for CaptionFontFamily.ProportionalSansSerif",
+      "name": "Droid Sans",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "assets": [
+        {
+          "file_name": "DroidSans-Bold.ttf",
+          "typefaces": [
+            {
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "DroidSans-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "$comment": "May be used for CaptionFontFamily.MonospacedSansSerif",
+      "name": "Droid Sans Mono",
+      "fallback": true,
+      "generic_family": "monospace",
+      "assets": [
+        {
+          "file_name": "DroidSansMono-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "$comment": "May be used for CaptionFontFamily.ProportionalSerif",
+      "name": "Droid Serif",
+      "fallback": true,
+      "generic_family": "serif",
+      "assets": [
+        {
+          "file_name": "DroidSerif-Bold.ttf",
+          "typefaces": [
+            {
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "DroidSerif-BoldItalic.ttf",
+          "typefaces": [
+            {
+              "weight": 700,
+              "slant": "italic"
+            }
+          ]
+        },
+        {
+          "file_name": "DroidSerif-Italic.ttf",
+          "typefaces": [
+            {
+              "slant": "italic"
+            }
+          ]
+        },
+        {
+          "file_name": "DroidSerif-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Material Design Icons",
+      "aliases": [
+        {
+          "names": [
+            "Material Icons",
+            "Material Design"
+          ]
+        }
+      ],
+      "fallback": false,
+      "assets": [
+        {
+          "file_name": "MaterialIcons-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "$comment": "Legacy Japanese font",
+      "name": "Motoya L Cedar W3 mono",
+      "fallback": true,
+      "generic_family": "monospace",
+      "aliases": [
+        {
+          "names": [
+            "Kosugi",
+            "Motoya L Cedar",
+            "Motoya L Cedar mono"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file_name": "MTLc3m.ttf",
+          "typefaces": [
+            {
+              "languages": [
+                "ja",
+                "en"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nanum Gothic",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "assets": [
+        {
+          "file_name": "NanumGothic-Regular.ttf",
+          "typefaces": [
+            {
+              "languages": [
+                "ko"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Color Emoji",
+      "fallback": true,
+      "generic_family": "emoji",
+      "assets": [
+        {
+          "file_name": "NotoColorEmoji.ttf",
+          "typefaces": [
+            {}
+          ]
+        },
+        {
+          "file_name": "NotoColorEmoji.v121.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Naskh Arabic UI",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "aliases": [
+        {
+          "names": [
+            "Noto Naskh UI"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file_name": "NotoNaskhArabicUI-Regular.ttf",
+          "typefaces": [
+            {
+              "languages": [
+                "ar"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans Armenian",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "assets": [
+        {
+          "file_name": "NotoSansArmenian-Regular.ttf",
+          "typefaces": [
+            {
+              "languages": [
+                "hy"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans Bengali UI",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "aliases": [
+        {
+          "names": [
+            "Noto Sans Bengali"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file_name": "NotoSansBengaliUI-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans Devanagari UI",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "aliases": [
+        {
+          "names": [
+            "Noto Sans Devanagari"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file_name": "NotoSansDevanagariUI-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans CJK HK",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "aliases": [
+        {
+          "names": [
+            "Noto Sans HK"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file_name": "NotoSansCJK-Black.ttc",
+          "typefaces": [
+            {
+              "index": 4,
+              "languages": [
+                "zh-HK"
+              ],
+              "weight": 900
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Bold.ttc",
+          "typefaces": [
+            {
+              "index": 4,
+              "languages": [
+                "zh-HK"
+              ],
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-DemiLight.ttc",
+          "typefaces": [
+            {
+              "index": 4,
+              "languages": [
+                "zh-HK"
+              ],
+              "weight": 350
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Light.ttc",
+          "typefaces": [
+            {
+              "index": 4,
+              "languages": [
+                "zh-HK"
+              ],
+              "weight": 300
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Medium.ttc",
+          "typefaces": [
+            {
+              "index": 4,
+              "languages": [
+                "zh-HK"
+              ],
+              "weight": 500
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Regular.ttc",
+          "typefaces": [
+            {
+              "index": 4,
+              "languages": [
+                "zh-HK"
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Thin.ttc",
+          "typefaces": [
+            {
+              "index": 4,
+              "languages": [
+                "zh-HK"
+              ],
+              "weight": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans CJK JP",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "aliases": [
+        {
+          "names": [
+            "Noto Sans JP"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file_name": "NotoSansCJK-Black.ttc",
+          "typefaces": [
+            {
+              "index": 0,
+              "languages": [
+                "ja"
+              ],
+              "weight": 900
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Bold.ttc",
+          "typefaces": [
+            {
+              "index": 0,
+              "languages": [
+                "ja"
+              ],
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-DemiLight.ttc",
+          "typefaces": [
+            {
+              "index": 0,
+              "languages": [
+                "ja"
+              ],
+              "weight": 350
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Light.ttc",
+          "typefaces": [
+            {
+              "index": 0,
+              "languages": [
+                "ja"
+              ],
+              "weight": 300
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Medium.ttc",
+          "typefaces": [
+            {
+              "index": 0,
+              "languages": [
+                "ja"
+              ],
+              "weight": 500
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Regular.ttc",
+          "typefaces": [
+            {
+              "index": 0,
+              "languages": [
+                "ja"
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Thin.ttc",
+          "typefaces": [
+            {
+              "index": 0,
+              "languages": [
+                "ja"
+              ],
+              "weight": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans CJK KR",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "aliases": [
+        {
+          "names": [
+            "Noto Sans KR"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file_name": "NotoSansCJK-Black.ttc",
+          "typefaces": [
+            {
+              "index": 1,
+              "languages": [
+                "ko"
+              ],
+              "weight": 900
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Bold.ttc",
+          "typefaces": [
+            {
+              "index": 1,
+              "languages": [
+                "ko"
+              ],
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-DemiLight.ttc",
+          "typefaces": [
+            {
+              "index": 1,
+              "languages": [
+                "ko"
+              ],
+              "weight": 350
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Light.ttc",
+          "typefaces": [
+            {
+              "index": 1,
+              "languages": [
+                "ko"
+              ],
+              "weight": 300
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Medium.ttc",
+          "typefaces": [
+            {
+              "index": 1,
+              "languages": [
+                "ko"
+              ],
+              "weight": 500
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Regular.ttc",
+          "typefaces": [
+            {
+              "index": 1,
+              "languages": [
+                "ko"
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Thin.ttc",
+          "typefaces": [
+            {
+              "index": 1,
+              "languages": [
+                "ko"
+              ],
+              "weight": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans CJK SC",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "aliases": [
+        {
+          "names": [
+            "Noto Sans SC"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file_name": "NotoSansCJK-Black.ttc",
+          "typefaces": [
+            {
+              "index": 2,
+              "languages": [
+                "zh-Hans",
+                "zh-CN"
+              ],
+              "weight": 900
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Bold.ttc",
+          "typefaces": [
+            {
+              "index": 2,
+              "languages": [
+                "zh-Hans",
+                "zh-CN"
+              ],
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-DemiLight.ttc",
+          "typefaces": [
+            {
+              "index": 2,
+              "languages": [
+                "zh-Hans",
+                "zh-CN"
+              ],
+              "weight": 350
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Light.ttc",
+          "typefaces": [
+            {
+              "index": 2,
+              "languages": [
+                "zh-Hans",
+                "zh-CN"
+              ],
+              "weight": 300
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Medium.ttc",
+          "typefaces": [
+            {
+              "index": 2,
+              "languages": [
+                "zh-Hans",
+                "zh-CN"
+              ],
+              "weight": 500
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Regular.ttc",
+          "typefaces": [
+            {
+              "index": 2,
+              "languages": [
+                "zh-Hans",
+                "zh-CN"
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Thin.ttc",
+          "typefaces": [
+            {
+              "index": 2,
+              "languages": [
+                "zh-Hans",
+                "zh-CN"
+              ],
+              "weight": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans CJK TC",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "aliases": [
+        {
+          "names": [
+            "Noto Sans TC"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file_name": "NotoSansCJK-Black.ttc",
+          "typefaces": [
+            {
+              "index": 3,
+              "languages": [
+                "zh-Hant",
+                "zh-TW",
+                "zh-Bopo"
+              ],
+              "weight": 900
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Bold.ttc",
+          "typefaces": [
+            {
+              "index": 3,
+              "languages": [
+                "zh-Hant",
+                "zh-TW",
+                "zh-Bopo"
+              ],
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-DemiLight.ttc",
+          "typefaces": [
+            {
+              "index": 3,
+              "languages": [
+                "zh-Hant",
+                "zh-TW",
+                "zh-Bopo"
+              ],
+              "weight": 350
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Light.ttc",
+          "typefaces": [
+            {
+              "index": 3,
+              "languages": [
+                "zh-Hant",
+                "zh-TW",
+                "zh-Bopo"
+              ],
+              "weight": 300
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Medium.ttc",
+          "typefaces": [
+            {
+              "index": 3,
+              "languages": [
+                "zh-Hant",
+                "zh-TW",
+                "zh-Bopo"
+              ],
+              "weight": 500
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Regular.ttc",
+          "typefaces": [
+            {
+              "index": 3,
+              "languages": [
+                "zh-Hant",
+                "zh-TW",
+                "zh-Bopo"
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Thin.ttc",
+          "typefaces": [
+            {
+              "index": 3,
+              "languages": [
+                "zh-Hant",
+                "zh-TW",
+                "zh-Bopo"
+              ],
+              "weight": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans Ethiopic",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "assets": [
+        {
+          "file_name": "NotoSansEthiopic-Regular.ttf",
+          "typefaces": [
+            {
+              "languages": [
+                "am",
+                "gez",
+                "om",
+                "ti",
+                "wal",
+                "tig",
+                "byn"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans Georgian",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "assets": [
+        {
+          "file_name": "NotoSansGeorgian-Regular.ttf",
+          "typefaces": [
+            {
+              "languages": [
+                "ka",
+                "xmf",
+                "lzz"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans Gujarati UI",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "aliases": [
+        {
+          "names": [
+            "Noto Sans Gujarati"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file_name": "NotoSansGujaratiUI-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans Hebrew",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "assets": [
+        {
+          "file_name": "NotoSansHebrew-Regular.ttf",
+          "typefaces": [
+            {
+              "languages": [
+                "he",
+                "yi",
+                "jrb",
+                "jpr",
+                "sam"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans Kannada",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "assets": [
+        {
+          "file_name": "NotoSansKannada-Regular.ttf",
+          "typefaces": [
+            {
+              "languages": [
+                "kn",
+                "tcy"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans Malayalam UI",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "aliases": [
+        {
+          "names": [
+            "Noto Sans Malayalam"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file_name": "NotoSansMalayalamUI-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans Mono CJK HK",
+      "aliases": [
+        {
+          "names": [
+            "Noto Sans Mono HK",
+            "Noto Mono CJK HK",
+            "Noto Mono HK"
+          ]
+        }
+      ],
+      "fallback": true,
+      "generic_family": "monospace",
+      "assets": [
+        {
+          "file_name": "NotoSansCJK-Bold.ttc",
+          "typefaces": [
+            {
+              "index": 9,
+              "languages": [
+                "zh-HK"
+              ],
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Regular.ttc",
+          "typefaces": [
+            {
+              "index": 9,
+              "languages": [
+                "zh-HK"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans Mono CJK JP",
+      "aliases": [
+        {
+          "names": [
+            "Noto Sans Mono JP",
+            "Noto Mono CJK JP",
+            "Noto Mono JP"
+          ]
+        }
+      ],
+      "fallback": true,
+      "generic_family": "monospace",
+      "assets": [
+        {
+          "file_name": "NotoSansCJK-Bold.ttc",
+          "typefaces": [
+            {
+              "index": 5,
+              "languages": [
+                "ja"
+              ],
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Regular.ttc",
+          "typefaces": [
+            {
+              "index": 5,
+              "languages": [
+                "ja"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans Mono CJK KR",
+      "aliases": [
+        {
+          "names": [
+            "Noto Sans Mono KR",
+            "Noto Mono CJK KR",
+            "Noto Mono KR"
+          ]
+        }
+      ],
+      "fallback": true,
+      "generic_family": "monospace",
+      "assets": [
+        {
+          "file_name": "NotoSansCJK-Bold.ttc",
+          "typefaces": [
+            {
+              "index": 6,
+              "languages": [
+                "ko"
+              ],
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Regular.ttc",
+          "typefaces": [
+            {
+              "index": 6,
+              "languages": [
+                "ko"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans Mono CJK SC",
+      "aliases": [
+        {
+          "names": [
+            "Noto Sans Mono SC",
+            "Noto Mono CJK SC",
+            "Noto Mono SC"
+          ]
+        }
+      ],
+      "fallback": true,
+      "generic_family": "monospace",
+      "assets": [
+        {
+          "file_name": "NotoSansCJK-Bold.ttc",
+          "typefaces": [
+            {
+              "index": 7,
+              "languages": [
+                "zh-Hans",
+                "zh-CN"
+              ],
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Regular.ttc",
+          "typefaces": [
+            {
+              "index": 7,
+              "languages": [
+                "zh-Hans",
+                "zh-CN"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans Mono CJK TC",
+      "aliases": [
+        {
+          "names": [
+            "Noto Sans Mono TC",
+            "Noto Mono CJK TC",
+            "Noto Mono TC"
+          ]
+        }
+      ],
+      "fallback": true,
+      "generic_family": "monospace",
+      "assets": [
+        {
+          "file_name": "NotoSansCJK-Bold.ttc",
+          "typefaces": [
+            {
+              "index": 8,
+              "languages": [
+                "zh-Hant",
+                "zh-TW",
+                "zh-Bopo"
+              ],
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSansCJK-Regular.ttc",
+          "typefaces": [
+            {
+              "index": 8,
+              "languages": [
+                "zh-Hant",
+                "zh-TW",
+                "zh-Bopo"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans Symbols",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "aliases": [
+        {
+          "names": [
+            "Noto Sans Symbol"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file_name": "NotoSansSymbols-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans Symbols 2",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "aliases": [
+        {
+          "names": [
+            "Noto Sans Symbol 2"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file_name": "NotoSansSymbols2-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans Telugu",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "assets": [
+        {
+          "file_name": "NotoSansTelugu-Regular.ttf",
+          "typefaces": [
+            {
+              "languages": [
+                "te",
+                "lmn",
+                "gon",
+                "wbq"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans Tamil UI",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "aliases": [
+        {
+          "names": [
+            "Noto Sans Tamil"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file_name": "NotoSansTamilUI-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans Thai UI",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "aliases": [
+        {
+          "names": [
+            "Noto Sans Thai"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file_name": "NotoSansThaiUI-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Serif CJK JP",
+      "fallback": true,
+      "generic_family": "serif",
+      "aliases": [
+        {
+          "names": [
+            "Noto Serif JP"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file_name": "NotoSerifCJK-Black.ttc",
+          "typefaces": [
+            {
+              "index": 0,
+              "languages": [
+                "ja"
+              ],
+              "weight": 900
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-Bold.ttc",
+          "typefaces": [
+            {
+              "index": 0,
+              "languages": [
+                "ja"
+              ],
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-ExtraLight.ttc",
+          "typefaces": [
+            {
+              "index": 0,
+              "languages": [
+                "ja"
+              ],
+              "weight": 200
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-Light.ttc",
+          "typefaces": [
+            {
+              "index": 0,
+              "languages": [
+                "ja"
+              ],
+              "weight": 300
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-Medium.ttc",
+          "typefaces": [
+            {
+              "index": 0,
+              "languages": [
+                "ja"
+              ],
+              "weight": 500
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-Regular.ttc",
+          "typefaces": [
+            {
+              "index": 0,
+              "languages": [
+                "ja"
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-SemiBold.ttc",
+          "typefaces": [
+            {
+              "index": 0,
+              "languages": [
+                "ja"
+              ],
+              "weight": 600
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Serif CJK KR",
+      "fallback": true,
+      "generic_family": "serif",
+      "aliases": [
+        {
+          "names": [
+            "Noto Serif KR"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file_name": "NotoSerifCJK-Black.ttc",
+          "typefaces": [
+            {
+              "index": 1,
+              "languages": [
+                "ko"
+              ],
+              "weight": 900
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-Bold.ttc",
+          "typefaces": [
+            {
+              "index": 1,
+              "languages": [
+                "ko"
+              ],
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-ExtraLight.ttc",
+          "typefaces": [
+            {
+              "index": 1,
+              "languages": [
+                "ko"
+              ],
+              "weight": 200
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-Light.ttc",
+          "typefaces": [
+            {
+              "index": 1,
+              "languages": [
+                "ko"
+              ],
+              "weight": 300
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-Medium.ttc",
+          "typefaces": [
+            {
+              "index": 1,
+              "languages": [
+                "ko"
+              ],
+              "weight": 500
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-Regular.ttc",
+          "typefaces": [
+            {
+              "index": 1,
+              "languages": [
+                "ko"
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-SemiBold.ttc",
+          "typefaces": [
+            {
+              "index": 1,
+              "languages": [
+                "ko"
+              ],
+              "weight": 600
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Serif CJK SC",
+      "fallback": true,
+      "generic_family": "serif",
+      "aliases": [
+        {
+          "names": [
+            "Noto Serif SC"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file_name": "NotoSerifCJK-Black.ttc",
+          "typefaces": [
+            {
+              "index": 2,
+              "languages": [
+                "zh-Hans",
+                "zh-CN"
+              ],
+              "weight": 900
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-Bold.ttc",
+          "typefaces": [
+            {
+              "index": 2,
+              "languages": [
+                "zh-Hans",
+                "zh-CN"
+              ],
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-ExtraLight.ttc",
+          "typefaces": [
+            {
+              "index": 2,
+              "languages": [
+                "zh-Hans",
+                "zh-CN"
+              ],
+              "weight": 200
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-Light.ttc",
+          "typefaces": [
+            {
+              "index": 2,
+              "languages": [
+                "zh-Hans",
+                "zh-CN"
+              ],
+              "weight": 300
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-Medium.ttc",
+          "typefaces": [
+            {
+              "index": 2,
+              "languages": [
+                "zh-Hans",
+                "zh-CN"
+              ],
+              "weight": 500
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-Regular.ttc",
+          "typefaces": [
+            {
+              "index": 2,
+              "languages": [
+                "zh-Hans",
+                "zh-CN"
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-SemiBold.ttc",
+          "typefaces": [
+            {
+              "index": 2,
+              "languages": [
+                "zh-Hans",
+                "zh-CN"
+              ],
+              "weight": 600
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noto Serif CJK TC",
+      "fallback": true,
+      "generic_family": "serif",
+      "aliases": [
+        {
+          "names": [
+            "Noto Serif TC"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file_name": "NotoSerifCJK-Black.ttc",
+          "typefaces": [
+            {
+              "index": 3,
+              "languages": [
+                "zh-Hant",
+                "zh-TW",
+                "zh-Bopo"
+              ],
+              "weight": 900
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-Bold.ttc",
+          "typefaces": [
+            {
+              "index": 3,
+              "languages": [
+                "zh-Hant",
+                "zh-TW",
+                "zh-Bopo"
+              ],
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-ExtraLight.ttc",
+          "typefaces": [
+            {
+              "index": 3,
+              "languages": [
+                "zh-Hant",
+                "zh-TW",
+                "zh-Bopo"
+              ],
+              "weight": 200
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-Light.ttc",
+          "typefaces": [
+            {
+              "index": 3,
+              "languages": [
+                "zh-Hant",
+                "zh-TW",
+                "zh-Bopo"
+              ],
+              "weight": 300
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-Medium.ttc",
+          "typefaces": [
+            {
+              "index": 3,
+              "languages": [
+                "zh-Hant",
+                "zh-TW",
+                "zh-Bopo"
+              ],
+              "weight": 500
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-Regular.ttc",
+          "typefaces": [
+            {
+              "index": 3,
+              "languages": [
+                "zh-Hant",
+                "zh-TW",
+                "zh-Bopo"
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "NotoSerifCJK-SemiBold.ttc",
+          "typefaces": [
+            {
+              "index": 3,
+              "languages": [
+                "zh-Hant",
+                "zh-TW",
+                "zh-Bopo"
+              ],
+              "weight": 600
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "$comment": "Used for CaptionFontFamily.Cursive",
+      "name": "Quintessential",
+      "fallback": true,
+      "generic_family": "cursive",
+      "assets": [
+        {
+          "file_name": "Quintessential-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Roboto",
+      "fallback": true,
+      "generic_family": "sans-serif",
+      "aliases": [
+        {
+          "names": [
+            "Roboto Condensed"
+          ],
+          "width": "condensed"
+        }
+      ],
+      "assets": [
+        {
+          "file_name": "Roboto-BlackItalic.ttf",
+          "typefaces": [
+            {
+              "slant": "italic",
+              "weight": 900
+            }
+          ]
+        },
+        {
+          "file_name": "Roboto-Black.ttf",
+          "typefaces": [
+            {
+              "weight": 900
+            }
+          ]
+        },
+        {
+          "file_name": "Roboto-BoldItalic.ttf",
+          "typefaces": [
+            {
+              "slant": "italic",
+              "weight": 300
+            }
+          ]
+        },
+        {
+          "file_name": "Roboto-Bold.ttf",
+          "typefaces": [
+            {
+              "weight": 300
+            }
+          ]
+        },
+        {
+          "file_name": "Roboto-Italic.ttf",
+          "typefaces": [
+            {
+              "slant": "italic"
+            }
+          ]
+        },
+        {
+          "file_name": "Roboto-LightItalic.ttf",
+          "typefaces": [
+            {
+              "slant": "italic",
+              "weight": 300
+            }
+          ]
+        },
+        {
+          "file_name": "Roboto-Light.ttf",
+          "typefaces": [
+            {
+              "weight": 300
+            }
+          ]
+        },
+        {
+          "file_name": "Roboto-MediumItalic.ttf",
+          "typefaces": [
+            {
+              "slant": "italic",
+              "weight": 500
+            }
+          ]
+        },
+        {
+          "file_name": "Roboto-Medium.ttf",
+          "typefaces": [
+            {
+              "weight": 500
+            }
+          ]
+        },
+        {
+          "file_name": "Roboto-Regular.ttf",
+          "typefaces": [
+            {
+              "weight": 400
+            }
+          ]
+        },
+        {
+          "file_name": "Roboto-ThinItalic.ttf",
+          "typefaces": [
+            {
+              "slant": "italic",
+              "weight": 100
+            }
+          ]
+        },
+        {
+          "file_name": "Roboto-Thin.ttf",
+          "typefaces": [
+            {
+              "weight": 100
+            }
+          ]
+        },
+        {
+          "file_name": "RobotoCondensed-BoldItalic.ttf",
+          "typefaces": [
+            {
+              "weight": 300,
+              "width": "condensed",
+              "slant": "italic"
+            }
+          ]
+        },
+        {
+          "file_name": "RobotoCondensed-Bold.ttf",
+          "typefaces": [
+            {
+              "weight": 300,
+              "width": "condensed"
+            }
+          ]
+        },
+        {
+          "file_name": "RobotoCondensed-Italic.ttf",
+          "typefaces": [
+            {
+              "width": "condensed",
+              "slant": "italic"
+            }
+          ]
+        },
+        {
+          "file_name": "RobotoCondensed-LightItalic.ttf",
+          "typefaces": [
+            {
+              "weight": 300,
+              "width": "condensed",
+              "slant": "italic"
+            }
+          ]
+        },
+        {
+          "file_name": "RobotoCondensed-Light.ttf",
+          "typefaces": [
+            {
+              "weight": 300,
+              "width": "condensed"
+            }
+          ]
+        },
+        {
+          "file_name": "RobotoCondensed-Regular.ttf",
+          "typefaces": [
+            {
+              "width": "condensed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Roboto Mono",
+      "fallback": true,
+      "generic_family": "monospace",
+      "assets": [
+        {
+          "file_name": "RobotoMono-BoldItalic.ttf",
+          "typefaces": [
+            {
+              "weight": 300,
+              "slant": "italic"
+            }
+          ]
+        },
+        {
+          "file_name": "RobotoMono-Bold.ttf",
+          "typefaces": [
+            {
+              "weight": 300
+            }
+          ]
+        },
+        {
+          "file_name": "RobotoMono-Italic.ttf",
+          "typefaces": [
+            {
+              "slant": "italic"
+            }
+          ]
+        },
+        {
+          "file_name": "RobotoMono-LightItalic.ttf",
+          "typefaces": [
+            {
+              "weight": 300,
+              "slant": "italic"
+            }
+          ]
+        },
+        {
+          "file_name": "RobotoMono-Light.ttf",
+          "typefaces": [
+            {
+              "weight": 300
+            }
+          ]
+        },
+        {
+          "file_name": "RobotoMono-MediumItalic.ttf",
+          "typefaces": [
+            {
+              "weight": 500,
+              "slant": "italic"
+            }
+          ]
+        },
+        {
+          "file_name": "RobotoMono-Medium.ttf",
+          "typefaces": [
+            {
+              "weight": 500
+            }
+          ]
+        },
+        {
+          "file_name": "RobotoMono-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        },
+        {
+          "file_name": "RobotoMono-ThinItalic.ttf",
+          "typefaces": [
+            {
+              "weight": 100,
+              "slant": "italic"
+            }
+          ]
+        },
+        {
+          "file_name": "RobotoMono-Thin.ttf",
+          "typefaces": [
+            {
+              "weight": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Roboto Slab",
+      "fallback": true,
+      "generic_family": "serif",
+      "assets": [
+        {
+          "file_name": "RobotoSlab-Bold.ttf",
+          "typefaces": [
+            {
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "RobotoSlab-Light.ttf",
+          "typefaces": [
+            {
+              "weight": 300
+            }
+          ]
+        },
+        {
+          "file_name": "RobotoSlab-Regular.ttf",
+          "typefaces": [
+            {
+              "weight": 400
+            }
+          ]
+        },
+        {
+          "file_name": "RobotoSlab-Thin.ttf",
+          "typefaces": [
+            {
+              "weight": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "$comment": "Used for CaptionFontFamily.Casual",
+      "name": "Short Stack",
+      "fallback": false,
+      "assets": [
+        {
+          "file_name": "ShortStack-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "$comment": "Metric-compatible substitute for Times New Roman",
+      "name": "Tinos",
+      "aliases": [
+        {
+          "names": [
+            "Times New Roman"
+          ]
+        }
+      ],
+      "fallback": false,
+      "generic_family": "sans-serif",
+      "assets": [
+        {
+          "file_name": "Tinos-Bold.ttf",
+          "typefaces": [
+            {
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "Tinos-BoldItalic.ttf",
+          "typefaces": [
+            {
+              "slant": "italic",
+              "weight": 700
+            }
+          ]
+        },
+        {
+          "file_name": "Tinos-Italic.ttf",
+          "typefaces": [
+            {
+              "slant": "italic"
+            }
+          ]
+        },
+        {
+          "file_name": "Tinos-Regular.ttf",
+          "typefaces": [
+            {}
+          ]
+        }
+      ]
+    }
+  ]
+}
